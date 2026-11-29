@@ -1,5 +1,7 @@
 # `mcp-billing-firewall`
 
+**Author:** **NAHIAN AKHTAR** · Senior AI Systems & QA Automation Engineer (New York, NY) · [nahianakhtar.github.io](https://nahianakhtar.github.io/)
+
 Zero-dependency Python 3.12 reverse proxy and security gateway for **MCP `2025-11-25` Streamable HTTP** servers. It unites four missing production primitives in one single-node runtime: inbound prompt-injection and SSRF blocking, outbound secret/PII scrubbing, atomic micro-credit `HTTP 402` / `x402` billing with Stripe and Polar HMAC webhooks, and a tamper-evident SHA-256 hash-chained SQLite WAL audit ledger.
 
 Live browser simulator (zero API keys): [Open Interactive Firewall & Billing Workbench](https://nahianakhtar.github.io/demos/mcp-firewall/)
